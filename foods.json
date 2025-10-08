@@ -1,0 +1,202 @@
+{
+    "1": {
+        "nome": "John Doe",
+        "foods": "pizza"
+    },
+    "2": {
+        "nome": "Jane Smith",
+        "foods": "sushi"
+    },
+    "3": {
+        "nome": "Michael Johnson",
+        "foods": "steak"
+    },
+    "4": {
+        "nome": "Emily Davis",
+        "foods": "ice cream"
+    },
+    "5": {
+        "nome": "William Brown",
+        "foods": "pasta"
+    },
+    "6": {
+        "nome": "Sarah Miller",
+        "foods": "tacos"
+    },
+    "7": {
+        "nome": "Daniel Taylor",
+        "foods": "burgers"
+    },
+    "8": {
+        "nome": "Jennifer Clark",
+        "foods": "salad"
+    },
+    "9": {
+        "nome": "Christopher Moore",
+        "foods": "lasagna"
+    },
+    "10": {
+        "nome": "Jessica Evans",
+        "foods": "ramen"
+    },
+    "11": {
+        "nome": "Matthew Wilson",
+        "foods": "chicken wings"
+    },
+    "12": {
+        "nome": "Amanda Martin",
+        "foods": "cookies"
+    },
+    "13": {
+        "nome": "David Anderson",
+        "foods": "hot dogs"
+    },
+    "14": {
+        "nome": "Ashley Murphy",
+        "foods": "cereal"
+    },
+    "15": {
+        "nome": "James Jackson",
+        "foods": "spaghetti"
+    },
+    "16": {
+        "nome": "Linda White",
+        "foods": "sushi"
+    },
+    "17": {
+        "nome": "Brian Harris",
+        "foods": "tacos"
+    },
+    "18": {
+        "nome": "Karen Garcia",
+        "foods": "pasta"
+    },
+    "19": {
+        "nome": "Robert Martinez",
+        "foods": "vegetarian curry"
+    },
+    "20": {
+        "nome": "Laura Thompson",
+        "foods": "ice cream cake"
+    },
+    "21": {
+        "nome": "Thomas Hall",
+        "foods": "grilled cheese"
+    },
+    "22": {
+        "nome": "Rebecca Lewis",
+        "foods": "steak"
+    },
+    "23": {
+        "nome": "Jason Turner",
+        "foods": "salmon"
+    },
+    "24": {
+        "nome": "Amy Walker",
+        "foods": "lobster"
+    },
+    "25": {
+        "nome": "Kevin Turner",
+        "foods": "pizza"
+    },
+    "26": {
+        "nome": "Michelle Perez",
+        "foods": "lasagna"
+    },
+    "27": {
+        "nome": "Joseph Nelson",
+        "foods": "sushi"
+    },
+    "28": {
+        "nome": "Mary Adams",
+        "foods": "tacos"
+    },
+    "29": {
+        "nome": "Patrick Wright",
+        "foods": "pho"
+    },
+    "30": {
+        "nome": "Nancy Scott",
+        "foods": "ice cream"
+    },
+    "31": {
+        "nome": "Ryan Cook",
+        "foods": "chicken tenders"
+    },
+    "32": {
+        "nome": "Lisa Baker",
+        "foods": "cereal"
+    },
+    "33": {
+        "nome": "Andrew Hill",
+        "foods": "pizza"
+    },
+    "34": {
+        "nome": "Stephanie Young",
+        "foods": "spaghetti carbonara"
+    },
+    "35": {
+        "nome": "Timothy Perez",
+        "foods": "steak"
+    },
+    "36": {
+        "nome": "Cynthia Turner",
+        "foods": "ramen"
+    },
+    "37": {
+        "nome": "Kenneth Russell",
+        "foods": "grilled vegetables"
+    },
+    "38": {
+        "nome": "Helen Butler",
+        "foods": "burgers"
+    },
+    "39": {
+        "nome": "Steven Wright",
+        "foods": "pizza"
+    },
+    "40": {
+        "nome": "Patricia Davis",
+        "foods": "ice cream"
+    },
+    "41": {
+        "nome": "Larry Reed",
+        "foods": "hot dogs"
+    },
+    "42": {
+        "nome": "Sandra Nelson",
+        "foods": "chicken curry"
+    },
+    "43": {
+        "nome": "Frank Thompson",
+        "foods": "sushi"
+    },
+    "44": {
+        "nome": "Angela Brooks",
+        "foods": "steak"
+    },
+    "45": {
+        "nome": "Samuel Miller",
+        "foods": "pizza"
+    },
+    "46": {
+        "nome": "Sharon Foster",
+        "foods": "pasta"
+    },
+    "47": {
+        "nome": "Carl Jenkins",
+        "foods": "tacos"
+    },
+    "48": {
+        "nome": "Rachel Martin",
+        "foods": "vegetarian chili"
+    },
+    "49": {
+        "nome": "Paula Morris",
+        "foods": "lasagna"
+    },
+    "50": {
+        "nome": "Gary Hernandez",
+        "foods": "chocolate cake"
+    }
+}
